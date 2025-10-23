@@ -1,3 +1,3 @@
-# chai aur backend series
+# backend series
 
-This is Video Series on backend with javascript
+This is Video Series with javascript
